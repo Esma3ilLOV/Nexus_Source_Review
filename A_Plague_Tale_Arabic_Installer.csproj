@@ -1,0 +1,53 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <AssemblyName>A_Plague_Tale_Arabic_Installer</AssemblyName>
+    <RootNamespace>APlagueTaleArabicInstaller</RootNamespace>
+    <PlatformTarget>x64</PlatformTarget>
+    <Optimize>true</Optimize>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <EnableDefaultEmbeddedResourceItems>false</EnableDefaultEmbeddedResourceItems>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <ApplicationManifest>src\app.manifest</ApplicationManifest>
+    <ApplicationIcon Condition="Exists('LocalAssets\installer_icon.ico')">LocalAssets\installer_icon.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="src\AssemblyInfo.cs" />
+    <Compile Include="src\Program.cs" />
+    <Compile Include="src\InstallerEngine.cs" />
+    <Compile Include="src\MainForm.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="src\app.manifest" />
+    <EmbeddedResource Include="Assets\donate_icon.png">
+      <LogicalName>donate_icon.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LocalAssets\header_art.png" Condition="Exists('LocalAssets\header_art.png')">
+      <LogicalName>header_art.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LocalAssets\tiktok_icon.png" Condition="Exists('LocalAssets\tiktok_icon.png')">
+      <LogicalName>tiktok_icon.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payload\All.psc" Condition="Exists('Payload\All.psc')">
+      <LogicalName>All.psc</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payload\FONT\ENGLISH.DPC" Condition="Exists('Payload\FONT\ENGLISH.DPC')">
+      <LogicalName>ENGLISH.DPC</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payload\TRTEXT\tt01.pc" Condition="Exists('Payload\TRTEXT\tt01.pc')">
+      <LogicalName>tt01.pc</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payload\SHA256SUMS.txt" Condition="Exists('Payload\SHA256SUMS.txt')">
+      <LogicalName>SHA256SUMS.txt</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
+</Project>

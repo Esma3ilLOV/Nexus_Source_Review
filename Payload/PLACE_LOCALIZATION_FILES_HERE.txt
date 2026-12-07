@@ -1,0 +1,8 @@
+Place the localization payload files from the release package here before building a full runtime EXE:
+
+  Payload\All.psc
+  Payload\FONT\ENGLISH.DPC
+  Payload\TRTEXT\tt01.pc
+  Payload\SHA256SUMS.txt
+
+Note: These files are intentionally excluded from the public source repository.

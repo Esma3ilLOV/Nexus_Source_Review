@@ -1,0 +1,32 @@
+====================================================================
+BUILD & INTEGRITY VERIFICATION REPORT — v2.6.0.0
+Project: A Plague Tale: Innocence Arabic Localization Installer
+====================================================================
+
+1. Independent Build Tests (Executed in Isolated %TEMP% Sandbox):
+   - Source-Only Build (build_with_csc.bat, no Payload / no LocalAssets):
+     * Compiler: C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe
+     * Result: PASSED (ExitCode = 0)
+     * Output Size: 53,760 bytes
+
+   - Solution Build (dotnet build A_Plague_Tale_Arabic_Installer.sln -c Release):
+     * Target Framework: net48 (.NET Framework 4.8)
+     * Result: PASSED (ExitCode = 0, 0 Warning(s), 0 Error(s))
+
+   - Full 1:1 Reproduction Build (build_with_csc.bat with local Payload & LocalAssets):
+     * Result: PASSED (ExitCode = 0)
+     * Output Size: 31,748,608 bytes (matches v2.6.0.0 release binary size)
+
+2. Public Source Package Contents & Checksums (Zero Binaries / Zero Game Files):
+   - src\AssemblyInfo.cs    |   738 bytes | SHA-256: FCCB7E3EC615DDAA17264025EA666731A5895F5EA0879A0AF47E6A488FC08C7C
+   - src\Program.cs         |  2,296 bytes | SHA-256: 73C0CAD25649B5726A82DDFD4026058FDA0BAFB10C5D757CD133F3595EC7A1B4
+   - src\InstallerEngine.cs | 21,470 bytes | SHA-256: 8F00C791128B16749D0ABB730202D5BE012C48128C53713400B24FBC9B39BA09
+   - src\MainForm.cs        | 56,306 bytes | SHA-256: 442EC11FC19DCCC2D253AECB1B64AB11B552C06FFD0016465CD58437872488B2
+   - src\app.manifest       |  1,043 bytes | SHA-256: EA0C0E9F8B19D4E0F8311BED7C443D04518441E82C21DD2A0688C20FDF591718
+   - Assets\donate_icon.png |   750 bytes | SHA-256: C08595C354103C09A7813546071A558B32015576668B0CF9C784E5737224B4D1
+
+3. Excluded Files (Verified Absent from Public Source Package):
+   - No .exe, .dll, or compiled binaries included.
+   - No original or localized game files (All.psc, FONT\ENGLISH.DPC, TRTEXT\tt01.pc) included.
+   - No external brand/cover assets (header_art.png, installer_icon.ico, tiktok_icon.png) included.
+====================================================================

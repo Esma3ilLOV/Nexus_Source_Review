@@ -1,0 +1,9 @@
+Optional external branding/cover assets excluded from the public source package:
+
+  LocalAssets\header_art.png
+  LocalAssets\installer_icon.ico
+  LocalAssets\tiktok_icon.png
+
+If present when running build_with_csc.bat or MSBuild/dotnet build, they are embedded automatically
+to produce a 1:1 reproduction of the original v2.6.0.0 release binary.
+If omitted, the project still compiles cleanly for source code inspection.
